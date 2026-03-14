@@ -1,0 +1,585 @@
+U-Boot 1.1.3 (Aug 10 2009 - 11:36:24)
+spic_busy_wait
+raspi_read_sr
+raspi_write_sr
+raspi_wait_ready
+raspi_read_devid
+raspi_erase
+raspi_unprotect
+raspi_read
+raspi_write
+raspi_erase_write
+ n;^
+Qkkbal
+i]Wb
+9a&g
+MGiI
+wn>Jj
+#.zf
++o*7
+DRAM:  
+*** failed ***
+relocate_code Pointer at: %08lx
+Please choose the operation: 
+   %d: Load system code to SDRAM via TFTP. 
+   %d: Load system code then write to Flash via TFTP. 
+   %d: Boot system code via Flash (default).
+   %d: Entr boot command line interface.
+   %d: Load Boot Loader code then write to Flash via TFTP. 
+ Please Input new ones /or Ctrl-C to discard
+	Input device IP 
+ipaddr
+(%s) 
+	Input server IP 
+serverip
+0x80200000
+0x88001000
+0x80100000
+	Input Uboot filename 
+uboot.bin
+	Input Linux FileSystem filename 
+bootfile
+0x80800000
+	Input Linux Kernel filename 
+uImage
+### ERROR ### Please RESET the board ###
+Warning: Abort rw rf register: too busy
+Warning: still busy
+Error: rw register failed
+ra_spi_init fail
+ethaddr
+loadaddr
+============================================ 
+Ralink UBoot Version: %s
+-------------------------------------------- 
+%s %s %s
+ASIC
+3052_MP2
+(Port5<->None)
+DRAM component: %d Mbits %s
+DRAM bus: %d bit
+Total memory: %d MBytes
+Flash component: SPI Flash
+Date:Aug 10 2009  Time:11:36:24
+icache: sets:%d, ways:%d, linesz:%d ,total:%d
+dcache: sets:%d, ways:%d, linesz:%d ,total:%d 
+ ##### The CPU freq = %d MHZ #### 
+ SDRAM bus set to 32 bit 
+SDRAM bus set to 16 bit 
+ SDRAM size =%d Mbytes
+You choosed %c
+%2d 
+0x%X
+3: System Boot system code via Flash.
+%d: System Load Linux to SDRAM via TFTP. 
+%d: System Load Linux Kernel then write to Flash via TFTP. 
+ Warning!! Erase Linux in Flash then burn new one. Are you sure?(Y/N)
+autostart
+%d: System Enter Boot Command Line Interface.
+%d: System Load uCos to SDRAM via TFTP. 
+%d: System Load UBoot to SDRAM via TFTP. 
+%d: System Load Boot Loader then write to Flash via TFTP. 
+ Warning!! Erase Boot Loader in Flash then burn new one. Are you sure?(Y/N)
+ Operation terminated
+Abort: bootloader size too big!
+System Boot Linux via Flash.
+## Warning: gatewayip needed but not set
+netretry
+once
+ARP Retry count exceeded; starting again
+ArpTimeoutCheck 
+%d.%d.%d.%d
+ en[%d] < ETHER_HDR_SIZE
+kaiker,bad length %d < %d
+ ntohs(arp->ar_hrd) != ARP_ETHER
+ ntohs(arp->ar_pro) != PROT_IP
+ arp->ar_hln != 6 
+ arp->ar_pln != 4 
+ NetOurIP 
+Got ARP REQUEST, return our IP
+Got ARP REPLY, set server/gtwy eth addr (%02x:%02x:%02x:%02x:%02x:%02x)
+Got it
+bad length %d < %d
+invalid RARP header
+len bad %d < %d
+checksum bad
+ ICMP Host Redirect to 
+none
+ NetTxPacket = 0x%08X 
+ KSEG1ADDR(NetTxPacket) = 0x%08X 
+ NetLoop,call eth_halt ! 
+ NetLoop,call eth_init ! 
+ eth_init is fail !!
+gatewayip
+netmask
+vlan
+nvlan
+*** ERROR: `serverip' not set
+*** ERROR: `ipaddr' not set
+*** ERROR: `eth%daddr' not set
+*** ERROR: No ethernet found.
+*** ERROR: `ethaddr' not set
+ Packet Buffer is empty ! 
+Abort
+Bytes transferred = %ld (%lx hex)
+filesize
+fileaddr
+ TIMEOUT_COUNT=%d,Load address: 0x%lx
+Loading: *
+octet
+timeout
+File too large
+File has bad magic
+	 %lu MB reveived
+ first block received  
+TFTP error: First block is not block 1 (%ld)
+Starting again
+ Same block again; ignore it 
+done
+TFTP error: '%s' (%d)
+Starting again
+Retry count exceeded; starting again
+test.bin
+*** Warning: no boot file name; using '%s'
+Using %s device
+TFTP from server 
+; our IP address is 
+; sending through gateway 
+Filename '%s'.
+ Size is 0x%x Bytes = 
+ethact
+No ethernet found.
+ethprime
+ [PRIME]
+eth%daddr
+Warning: %s MAC addresses don't match:
+Address in SROM is         %02X:%02X:%02X:%02X:%02X:%02X
+Address in environment is  %02X:%02X:%02X:%02X:%02X:%02X
+eth_set_enetaddr(num=%d, addr=%s)
+Setting new HW address on %s
+New Address is             %02X:%02X:%02X:%02X:%02X:%02X
+Trying %s
+ ETH_STATE_ACTIVE!! 
+FAIL
+unknown
+ Interloopback test! So RxDMA is Stop !  
+ shnat_flow_table_free_entry_enqueue is called,item== NULL 
+Failed to allocate memory
+Eth0 (10/100-M)
+  RT2880_TX_DMA_BUSY !!! 
+ Waitting for RX_DMA_BUSY status Start... 
+done
+ Ring0,Set TX DMA loop back to CPU !! 
+ Header Payload scatter function is Disable !! 
+%s: bad packet size: %d
+ Warring!! Packet Length has error !!,In normal mode !
+ Warrng Packet Buffer is Empty!!
+ Normal Mode,Packet received from CPU port,plen=%d 
+mdio
+mdio   - Ralink PHY register R/W command !!
+mdio.r [phy_addr(dec)] [reg_addr(dec)] 
+mdio.w [phy_addr(dec)] [reg_addr(dec)] [data(HEX)] 
+mdio.anoff GMAC1 Force link status enable !!  
+mdio.anon GMAC1 Force link status disable !!  
+mdio.wb [phy register(dec)] [bit offset(Dec)] [Value(0/1)]  
+ MDIO Read operation is ongoing !!
+ MDIO Read operation is ongoing and Time Out!!
+ MDIO Write operation is ongoing !!
+ MDIO Write operation is ongoing and Time Out!!
+mdio.anoff
+ GMAC1 Force link status enable !! 
+mdio.anon
+ GMAC1 Force link status disable !! 
+mdio.r
+Usage:
+ mdio.r addr[0x%08X]=0x%04X
+ Read addr[0x%08X] is Fail!!
+mdio.w
+ mdio.w addr[0x%08X]  value[0x%08X]
+mdio.wb
+ Rasd PHY fail while mdio.wb was called
+ Set bit[%d] to '1' 
+ Set bit[%d] to '0' 
+ mdio.wb addr[0x%08X]  value[0x%08X]
+ Write[0x%08X] is Fail!!
+erase
+erase   - erase SPI FLASH memory
+erase all
+    - erase all FLASH banks
+erase uboot
+    - erase uboot block
+erase linux
+    - erase linux kernel block
+cp      - memory copy
+cp.uboot
+    - copy uboot block
+cp.linux
+    - copy linux kernel block
+at25df321
+fl016a1f
+mx25l1605d
+mx25l3205d
+mx25l6405d
+mx25l12805d
+Sfl128p
+%s: fail 
+spi_wait_nsec: %x 
+%s: ret: %x
+%s: read_sr fail: %x
+spi deice id: %x %x %x %x %x (%x)
+find flash: %s
+Warning: un-recognized chip ID, please update bootloader!
+%s: offs:%x len:%x
+%s: from:%x len:%x 
+warning: rdlen != len
+%s: to:%x len:%x 
+%s: rc:%x page_size:%x
+%s: offs:%x, count:%x
+Abort: image size larger than %d!
+Done!
+cp.linux
+ Copy linux image[%d byte] to SPI Flash[0x%08X].... 
+cp.uboot
+ Copy uboot[%d byte] to SPI Flash[0x%08X].... 
+linux
+uboot
+ Erase linux kernel block !!
+From 0x%X length 0x%X
+ Erase u-boot block !!
+## Command too long!
+** Too many args (max. %d) **
+Unknown command '%s' - try 'help'
+bootdelay
+bootcmd
+RT3052 # 
+<INTERRUPT>
+reset
+reset   - Perform RESET of the CPU
+go      - start application at address 'addr'
+addr [arg ...]
+    - start application at address 'addr'
+      passing 'arg' as arguments
+## Starting application at 0x%08lX ...
+## Application terminated, rc = 0x%lX
+bootm
+bootm   - boot application image from memory
+[addr [arg ...]]
+    - boot application image stored in memory
+	passing arguments 'arg ...'; when booting a Linux kernel,
+	'arg' can be the address of an initrd image
+   Image Name:   %.*s
+   Created:      %4d-%02d-%02d  %2d:%02d:%02d UTC
+   Image Type:   
+Invalid OS
+NetBSD
+Linux
+VxWorks
+U-Boot
+RTEMS
+Unknown OS
+Unknown Architecture
+Invalid CPU
+Alpha
+Intel x86
+IA64
+MIPS
+MIPS 64 Bit
+PowerPC
+IBM S390
+SuperH
+SPARC
+SPARC 64 Bit
+M68K
+Microblaze
+Unknown Image
+Invalid Image
+Standalone Program
+Kernel Image
+RAMDisk Image
+Multi-File Image
+Firmware
+Script
+gzip compressed
+unknown compression
+bzip2 compressed
+uncompressed
+lzma compressed
+%s %s %s (%s)
+   Data Size:    %d Bytes = 
+   Load Address: %08x
+   Entry Point:  %08x
+   Contents:
+   Image %d: %8ld Bytes = 
+Error: Bad gzipped data
+Error: gunzip out of data in header
+Error: inflateInit2() returned %d
+Error: inflate() returned %d
+verify
+## Booting image at %08lx ...
+Bad Magic Number,%08X 
+Bad Header Checksum
+   Verifying Checksum ... 
+Bad Data CRC
+Unsupported Architecture 0x%x
+Wrong Image Type for %s command
+Standalone Application
+Unimplemented compression type %d
+   XIP %s ... 
+   Uncompressing %s ... 
+GUNZIP ERROR - must RESET board to recover
+LZMA ERROR %d - must RESET board to recover
+Can't boot image type %d
+## Control returned to monitor - resetting...
+tftpboot
+tftpboot- boot image via network using TFTP protocol
+[loadAddress] [bootfilename]
+ netboot_common, argc= %d 
+NetBootFileXferSize= %08x
+hostname
+rootpath
+dnsip
+domain
+Automatic boot of image at addr 0x%08lX ...
+saveenv
+saveenv - save environment variables to persistent storage
+setenv
+setenv  - set environment variables
+name value ...
+    - set environment variable 'name' to 'value ...'
+setenv name
+    - delete environment variable 'name'
+printenv
+printenv- print environment variables
+    - print values of all environment variables
+printenv name ...
+    - print value of environment variable 'name'
+Environment size: %d/%d bytes
+ ** Abort
+## Error: "%s" not defined
+serial#
+stdin
+Can't overwrite "%s"
+stdout
+stderr
+Can't delete "%s"
+baudrate
+## Baudrate %d bps not supported
+## Switch baudrate to %d bps and press ENTER ...
+## Error: environment overflow, "%s" deleted
+Saving Environment to %s...
+?       - alias for 'help'
+help
+help    - print online help
+[command ...]
+    - show help information (for 'command')
+'help' prints online help for the monitor commands.
+Without arguments, it prints a short usage message for all commands.
+To get detailed help information for specific commands you can type
+'help' with one or more command names as arguments.
+version
+version - print monitor version
+- No help available.
+Unknown command '%s' - try 'help' without arguments for list of all known commands
+Cannot initialize the list of devices!
+serial
+*** Warning - bad CRC, using default environment
+SPI Flash
+Erasing SPI Flash...
+Writing to SPI Flash...
+error %d!
+mw      - memory write (fill)
+[.b, .w, .l] address value [count]
+    - write memory
+nm      - memory modify (constant address)
+[.b, .w, .l] address
+    - memory modify, read and keep address
+mm      - memory modify (auto-incrementing)
+[.b, .w, .l] address
+    - memory modify, auto increment address
+md      - memory display
+[.b, .w, .l] address [# of objects]
+    - memory display
+%08lx:
+ %08x
+ %04x
+ %02x
+    
+%2ld
+.%ld
+ %cB%s
+0123456789abcdefghijklmnopqrstuvwxyz
+0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+<NULL>
+file error
+stream error
+data error
+insufficient memory
+buffer error
+stream end
+0.95P
+unknown compression method
+invalid window size
+invalid reserved bit
+incorrect header check
+invalid stored block lengths
+invalid block type
+too many length or distance symbols
+oversubscribed dynamic bit lengths tree
+incomplete dynamic bit lengths tree
+invalid bit length repeat
+oversubscribed literal/length tree
+incomplete literal/length tree
+invalid distance code
+invalid literal/length code
+incorrect data check
+Board: Ralink APSoC 
+bootargs
+## Loading Ramdisk Image at %08lx ...
+Bad Magic Number
+No Linux MIPS Ramdisk Image
+No initrd
+## Transferring control to Linux (at address %08lx) ...
+## Giving linux memsize in MB, %lu
+memsize
+0x%08X
+initrd_start
+initrd_size
+flash_start
+flash_size
+Starting kernel ...
+00:AA:BB:CC:DD:10
+        
+bootcmd=tftp
+bootdelay=1
+baudrate=57600
+ethaddr="00:AA:BB:CC:DD:10"
+ipaddr=10.10.10.123
+serverip=10.10.10.3
+ramargs=setenv bootargs root=/dev/ram rw
+addip=setenv bootargs $(bootargs) ip=$(ipaddr):$(serverip):$(gatewayip):$(netmask):$(hostname):$(netdev):off
+addmisc=setenv bootargs $(bootargs) console=ttyS0,$(baudrate) ethaddr=$(ethaddr) panic=1
+flash_self=run ramargs addip addmisc;bootm $(kernel_addr) $(ramdisk_addr)
+kernel_addr=BFC40000
+u-boot=u-boot.bin
+load=tftp 8A100000 $(u-boot)
+u_b=protect off 1:0-1;era 1:0-1;cp.b 8A100000 BC400000 $(filesize)
+loadfs=tftp 8A100000 root.cramfs
+u_fs=era bc540000 bc83ffff;cp.b 8A100000 BC540000 $(filesize)
+test_tftp=tftp 8A100000 root.cramfs;run test_tftp
+(((((
+AAAAAA
+BBBBBB
+admin
+TendaAP
+TendaAP
+0.0.0.0
+admin
+0.pool.ntp.org
+1812;;;
+NONE
+Tenda_160E58
+NONE
+Tenda
+2346
+3;7;1;1
+4;4;3;2
+6;10;4;3
+0;0;94;47
+0;0;0;0		
+3;7;2;2		
+4;4;3;2		
+10;10;4;3		
+0;0;94;47
+0;0;0;0		
+0;0;0;0	
+12345678
+12345678
+12345678
+TendaInitialAP
+WPA-EAP
+scaptest
+OPEN
+3600
+DISABLE
+Tenda
+12345678
+12345678
+12345678
+22222
+33333
+44444
+22222
+33333
+44444
+22222
+33333
+44444
+22222
+33333
+44444
+TendaAPClient
+pptp_host
+pass
+pptp_user
+0.0.0.0
+pass
+l2tp_user
+admin
+TendaAP
+TendaAP
+0.0.0.0
+admin
+0.pool.ntp.org
+1812;;;
+NONE
+Tenda_160E58
+NONE
+Tenda
+2346
+3;7;1;1
+4;4;3;2
+6;10;4;3
+0;0;94;47
+0;0;0;0		
+3;7;2;2		
+4;4;3;2		
+10;10;4;3		
+0;0;94;47
+0;0;0;0		
+0;0;0;0	
+12345678
+12345678
+12345678
+TendaInitialAP
+WPA-EAP
+scaptest
+OPEN
+3600
+DISABLE
+Tenda
+12345678
+12345678
+12345678
+22222
+33333
+44444
+22222
+33333
+44444
+22222
+33333
+44444
+22222
+33333
+44444
+TendaAPClient
+pptp_host
+pass
+pptp_user
+0.0.0.0
+pass
+l2tp_user
+C0Rw
+C0Rf
+linkn_16MB2MB_311rv2
+06:10:47 11/12/2010
