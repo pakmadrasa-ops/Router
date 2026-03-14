@@ -1,0 +1,18 @@
+binwalk  test.bin
+
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+0             0x0             uImage header, header size: 64 bytes, header CRC: 0x4E16F73B, created: 2009-08-10 03:36:55, image size: 98188 bytes, Data Address: 0x80200000, Entry Point: 0x80200000, data CRC: 0xE7F058D0, OS: Linux, CPU: MIPS, image type: Standalone Program, compression type: none, image name: "SPI Flash Image"
+40293         0x9D65          JBOOT STAG header, image id: 16, timestamp 0x21100000, image size: 33554576 bytes, image JBOOT checksum: 0x0, header JBOOT checksum: 0x2110
+64781         0xFD0D          JBOOT STAG header, image id: 2, timestamp 0xA020918, image size: 68182016 bytes, image JBOOT checksum: 0x8230, header JBOOT checksum: 0x5800
+68029         0x109BD         JBOOT STAG header, image id: 2, timestamp 0xB026818, image size: 184566832 bytes, image JBOOT checksum: 0x6000, header JBOOT checksum: 0x6010
+76577         0x12B21         JBOOT STAG header, image id: 6, timestamp 0xCB10, image size: 799836416 bytes, image JBOOT checksum: 0x4000, header JBOOT checksum: 0x2110
+76645         0x12B65         JBOOT STAG header, image id: 6, timestamp 0x1F00CB10, image size: 554713088 bytes, image JBOOT checksum: 0xA010, header JBOOT checksum: 0xFF00
+80544         0x13AA0         U-Boot version string, "U-Boot 1.1.3 (Aug 10 2009 - 11:36:24)"
+81104         0x13CD0         CRC32 polynomial table, little endian
+327680        0x50000         uImage header, header size: 64 bytes, header CRC: 0xD1A4300C, created: 2010-11-11 22:10:47, image size: 654824 bytes, Data Address: 0x80300000, Entry Point: 0x80300000, data CRC: 0xDB96E8C7, OS: Linux, CPU: MIPS, image type: Standalone Program, compression type: none, image name: "linkn_16MB2MB_311rv2"
+334605        0x51B0D         JBOOT STAG header, image id: 16, timestamp 0xB900B910, image size: 1065214 bytes, image JBOOT checksum: 0x912, header JBOOT checksum: 0x0
+336137        0x52109         JBOOT STAG header, image id: 6, timestamp 0x6510, image size: 4221863424 bytes, image JBOOT checksum: 0x40FF, header JBOOT checksum: 0x214
+337920        0x52800         LZMA compressed data, properties: 0x5D, dictionary size: 8388608 bytes, uncompressed size: 2069104 bytes
+
